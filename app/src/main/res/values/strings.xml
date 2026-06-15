@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Tarefa</string>
+    <string name="minhas_tarefas">Minhas Tarefas</string>
+    <string name="organize_suas_tarefas_do_dia">Organize suas tarefas do dia</string>
+    <string name="adicionar_tarefa">Adicionar Tarefa</string>
+    <string name="titulo_da_tarefa">Título da tarefa</string>
+    <string name="descricao_da_tarefa">Descrição da tarefa</string>
+    <string name="home">Home</string>
+    <string name="tarefas">Tarefas</string>
+</resources>
